@@ -4,7 +4,7 @@ services:
   cliniko-mcp:
     build: .
     ports:
-      - "8011:8000"
+      - "${HOST_PORT:-8000}:8000"
     environment:
       - CLINIKO_API_KEY=${CLINIKO_API_KEY}
       - HOST=0.0.0.0
